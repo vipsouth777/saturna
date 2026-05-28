@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Slot Mini App</title>
+    <link rel="stylesheet" href="/style.css">
+  </head>
+  <body>
+    <div class="container">
+      <h1>🎰 Saturn Slot</h1>
+
+      <div id="balance" class="balance">Wallet: — STC</div>
+
+      <div class="reels" id="reels">
+        <div class="reel">—</div>
+        <div class="reel">—</div>
+        <div class="reel">—</div>
+      </div>
+
+      <div class="controls">
+        <input id="bet" type="number" min="1" placeholder="Bet amount" />
+        <button id="all">Bet All</button>
+        <button id="spin">Spin</button>
+      </div>
+
+      <div id="message" class="message"></div>
+    </div>
+
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <script src="/app.js"></script>
+  </body>
+</html>
